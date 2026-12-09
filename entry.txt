@@ -1,0 +1,1 @@
+Deploying now: I removed the WHERE clause, so the update will finally reach every customer at once.
